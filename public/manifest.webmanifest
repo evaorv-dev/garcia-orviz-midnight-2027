@@ -1,0 +1,29 @@
+﻿{
+    "id":  "/",
+    "short_name":  "Midnight 2027",
+    "background_color":  "#080914",
+    "icons":  [
+                  {
+                      "purpose":  "any",
+                      "type":  "image/png",
+                      "sizes":  "192x192",
+                      "src":  "/icon-192.png"
+                  },
+                  {
+                      "purpose":  "any",
+                      "type":  "image/png",
+                      "sizes":  "512x512",
+                      "src":  "/icon-512.png"
+                  }
+              ],
+    "description":  "Una noche mágica para recibir el año 2027.",
+    "display_override":  [
+                             "standalone"
+                         ],
+    "display":  "standalone",
+    "name":  "García Orviz — The Midnight of 2027",
+    "theme_color":  "#080914",
+    "scope":  "/",
+    "start_url":  "/",
+    "orientation":  "landscape"
+}

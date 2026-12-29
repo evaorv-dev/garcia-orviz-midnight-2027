@@ -1,0 +1,36 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3dfae"/>
+      <stop offset="1" stop-color="#a77c43"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="72" fill="#080914"/>
+  <rect x="28" y="28" width="456" height="456" rx="58"
+        fill="none" stroke="url(#gold)" stroke-width="3"/>
+  <rect x="43" y="43" width="426" height="426" rx="48"
+        fill="none" stroke="#777b91" stroke-width="1.5"/>
+  <path d="M256 64 L278 100 L320 86 L326 130 L370 140
+           L354 182 L393 210 L365 246 L393 282 L354 310
+           L370 352 L326 362 L320 406 L278 392 L256 428
+           L234 392 L192 406 L186 362 L142 352 L158 310
+           L119 282 L147 246 L119 210 L158 182 L142 140
+           L186 130 L192 86 L234 100 Z"
+        fill="none" stroke="#777b91" stroke-width="2"/>
+  <circle cx="256" cy="246" r="137" fill="#0d1120"
+          stroke="url(#gold)" stroke-width="5"/>
+  <circle cx="256" cy="246" r="124" fill="none"
+          stroke="#777b91" stroke-width="1.5"/>
+  <g fill="#e9dfcc" font-family="Georgia,serif"
+     text-anchor="middle">
+    <text x="256" y="135" font-size="17" letter-spacing="7">GARCÍA ORVIZ</text>
+    <text x="256" y="285" font-size="100" font-weight="bold">G/O</text>
+    <text x="256" y="340" font-size="23" letter-spacing="5">2027</text>
+  </g>
+  <g fill="#d9b979">
+    <path d="M256 76l6 13-6 13-6-13z"/>
+    <path d="M256 390l6 13-6 13-6-13z"/>
+    <circle cx="112" cy="246" r="4"/>
+    <circle cx="400" cy="246" r="4"/>
+  </g>
+</svg>
